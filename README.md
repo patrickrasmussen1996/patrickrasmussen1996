@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="./ea785ad5-1fac-49f1-b404-61a11080d573.png" alt="AI-generated gamer rabbit and fantasy game development banner" width="100%">
+
+</div>
+
+<div align="center">
+
 # What's Up, Dev? 🐰
 
 ### Patrick Rasmussen · Denmark 🇩🇰
