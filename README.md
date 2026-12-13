@@ -13,7 +13,7 @@
 **Nursing student by day. Homebrew enthusiast in my spare time.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-8957e5?style=for-the-badge&logo=github)](https://github.com/patrickrasmussen1996?tab=repositories)
-[![YouTube](https://img.shields.io/badge/YouTube-Gameplay-red?style=for-the-badge&logo=youtube)](https://youtu.be/2H7E8WosEIA)
+[![YouTube](https://img.shields.io/badge/YouTube-Gameplay-red?style=for-the-badge&logo=youtube)](https://youtu.be/78SwY0XnNrE)
 [![Reddit](https://img.shields.io/badge/Reddit-Dev%20Discussion-FF4500?style=for-the-badge&logo=reddit)](https://www.reddit.com/r/VitaPiracy/comments/1yc4bpl/tes_iv_oblivion_ps_vita/)
 
 </div>
@@ -22,13 +22,24 @@
 
 ### [Oblivion – Ultimate Vita Edition](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition)
 
+**🐇 OUT NOW — v0.0.1 · Unstable Pre-Alpha (p513)**
+
+Released December 13, 2026.
+
+[![Download](https://img.shields.io/badge/Download-v0.0.1-8957e5?style=for-the-badge&logo=github)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1)
+[![Installation](https://img.shields.io/badge/Installation-Guide-238636?style=for-the-badge)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/blob/main/INSTALLATION.md)
+
 An experimental native ARMv7 port of the original 2006 game to PlayStation Vita, building on existing community reverse-engineering work.
 
-My focus is on real hardware testing, rendering accuracy, performance and stability. The project is still in development, with a target of stable 30 FPS where achievable.
+The first public pre-alpha follows a successful physical PS Vita Slim test of build p513, from character creation through the original tutorial, class selection and sewer exit into Cyrodiil, followed by fast travel.
 
-[![Genuine photograph of build p446 running on physical PS Vita OLED](https://i.ytimg.com/vi/2H7E8WosEIA/hqdefault.jpg?v=20261213)](https://youtu.be/2H7E8WosEIA)
+[![Latest p513 installation and gameplay demonstration](https://i.ytimg.com/vi/78SwY0XnNrE/hqdefault.jpg)](https://youtu.be/78SwY0XnNrE)
 
-*The updated thumbnail is a genuine photograph of build p446 running on my physical PS Vita OLED. The linked video shows earlier build p141 recorded directly on physical PS Vita hardware.*
+*Latest video: 38 minutes of installation and gameplay on physical PS Vita hardware.*
+
+My focus is on real hardware testing, rendering accuracy, performance and stability. Stable 30 FPS where achievable remains a goal, not a guarantee. The next planned technical experiment is STEP286: Direct GXM rendering.
+
+This is a free, experimental hobby project. Expect bugs and inconsistent performance; no future updates or support are guaranteed. Users must provide their own lawfully obtained original PC game files.
 
 ## 💻 Technologies & interests
 
