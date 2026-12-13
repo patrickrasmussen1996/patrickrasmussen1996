@@ -26,9 +26,9 @@ An experimental native ARMv7 port of the original 2006 game to PlayStation Vita,
 
 My focus is on real hardware testing, rendering accuracy, performance and stability. The project is still in development, with a target of stable 30 FPS where achievable.
 
-[![Physical PS Vita gameplay](https://i.ytimg.com/vi/2H7E8WosEIA/hqdefault.jpg)](https://youtu.be/2H7E8WosEIA)
+[![Genuine photograph of build p446 running on physical PS Vita OLED](https://i.ytimg.com/vi/2H7E8WosEIA/hqdefault.jpg?v=20261213)](https://youtu.be/2H7E8WosEIA)
 
-*AI-generated promotional thumbnail. The linked video shows actual physical PS Vita gameplay.*
+*The updated thumbnail is a genuine photograph of build p446 running on my physical PS Vita OLED. The linked video shows earlier build p141 recorded directly on physical PS Vita hardware.*
 
 ## 💻 Technologies & interests
 
